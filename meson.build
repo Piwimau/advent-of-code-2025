@@ -50,7 +50,12 @@ deps += cpp.find_library('m', required: false)
 
 sh = find_program('sh')
 
-days = ['day-01-secret-entrance', 'day-02-gift-shop', 'day-03-lobby']
+days = [
+    'day-01-secret-entrance',
+    'day-02-gift-shop',
+    'day-03-lobby',
+    'day-04-printing-department',
+]
 
 incs = include_directories('include')
 
