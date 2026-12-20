@@ -34,7 +34,7 @@ coming years.
 
 The general structure of this project is as follows:
 
-```plaintext
+```txt
 day-01-secret-entrance/
   resources/
     .gitkeep
@@ -83,7 +83,7 @@ If you want to try out one of my solutions, simply follow these steps below:
 2. Clone the repository (or download the source code) to a directory of your
    choice.
 
-   ```shell
+   ```sh
    git clone https://github.com/Piwimau/advent-of-code-2025 ./advent-of-code-2025
    cd ./advent-of-code-2025
    ```
@@ -91,7 +91,7 @@ If you want to try out one of my solutions, simply follow these steps below:
 3. Once you have downloaded the source code, you can configure the build
    process:
 
-   ```shell
+   ```sh
    meson setup build
    ```
 
@@ -99,7 +99,7 @@ If you want to try out one of my solutions, simply follow these steps below:
    debug executables. To build optimized release executables instead, specify
    the `--buildtype=release` option:
 
-   ```shell
+   ```sh
    meson setup build --buildtype=release
    ```
 
@@ -107,13 +107,13 @@ If you want to try out one of my solutions, simply follow these steps below:
    `<day>` corresponds to the directory of the day (e.g.,
    `day-01-secret-entrance`):
 
-   ```shell
+   ```sh
    meson compile -C build <day>
    ```
 
 4. To run the solution for a specific day, run the following command:
 
-   ```shell
+   ```sh
    meson compile -C build run-<day>
    ```
 
