@@ -58,6 +58,7 @@ days = [
     'day-05-cafeteria',
     'day-06-trash-compactor',
     'day-07-laboratories',
+    'day-08-playground',
 ]
 
 incs = include_directories('include')
